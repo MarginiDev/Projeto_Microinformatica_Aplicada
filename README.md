@@ -1,1 +1,0 @@
-# Projeto_Microinformatica_Aplicada
